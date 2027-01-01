@@ -52,10 +52,10 @@ skills = ["pyyaml>=6.0,<7"]
 models = ["httpx>=0.28,<1"]
 web = ["fastapi>=0.116,<1", "uvicorn>=0.35,<1", "python-multipart>=0.0.20,<1"]
 cloud = ["asyncpg>=0.30,<1"]
-knowledge = ["pillow>=13,<14", "pypdf>=6.21.4,<7", "pyyaml>=6.0,<7"]
+knowledge = ["pillow>=13,<14", "pypdf>=6.21.4,<8", "pyyaml>=6.0,<7"]
 cli = ["httpx>=0.28,<1", "pydantic-settings>=2.10,<3", "pyyaml>=6.0,<7", "typer>=0.16,<1",
        "fastapi>=0.116,<1", "uvicorn>=0.35,<1", "python-multipart>=0.0.20,<1",
-       "pillow>=13,<14", "pypdf>=6.21.4,<7"]
+       "pillow>=13,<14", "pypdf>=6.21.4,<8"]
 
 platform = [
   "arq>=0.26,<1",
@@ -84,7 +84,7 @@ all = [
   "langgraph>=1.2.14,<2",
   "pillow>=13,<14",
   "pydantic-settings>=2.10,<3",
-  "pypdf>=6.21.4,<7",
+  "pypdf>=6.21.4,<8",
   "python-multipart>=0.0.20,<1",
   "pyyaml>=6.0,<7",
   "typer>=0.16,<1",
